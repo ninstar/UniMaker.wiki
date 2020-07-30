@@ -95,7 +95,7 @@
 > O arquivo não foi gerado corretamente, algo pode ter interrompido o processo de exportação, geralmente quando o jogo é fechado durante o processo de salvamento ou aparece algum fatal error. Não há como recuperá-lo.
 
 • **As músicas não estão tocando.**
-> Tente mover o diretório do jogo para um local mais curto. Se estiver em um driver diferente, tente movê-lo para o principal (geralmente ``C:/``)
+> Tente mover o diretório do jogo para um local mais curto. Se estiver em um driver diferente, tente movê-lo para o principal (geralmente ``C:\``)
 
 • **Não consigo alterar a ligação das teclas.**
 > No 1.S, não é possível, no entanto, você pode usar gamepads compatíveis com *DirectInput* ou *Xinput* ativando-o no menu de configurações.
@@ -141,8 +141,8 @@
 Primeiro, você deve procurar uma base, na pasta ``/Courses/[Customization Example]`` existem três modelos diferentes que você pode usar:
 
 - **Simple** [Recomendado]
-- **Layered GFX Parallax & Particles**
-- **Animated & Custom Effects**
+- **Layers, Parallax & Particles**
+- **Animations**
 
 Após escolher um modelo, modifique todos os recursos que desejar com um editor de imagens (para sprites) e um editor de áudio (para músicas) de sua escolha.
 
