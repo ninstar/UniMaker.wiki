@@ -389,7 +389,7 @@ If you want to use custom songs in another theme: open the **audio menu** and th
 
 # Developer Guide
 
-*This section is made specifically for developers or people interested in modifying the source code, if you are a common user you can ignore it completely.*
+*This section is made specifically for developers and people who are interested in modifying the source code.*
 
 ## Requirements
 
