@@ -348,7 +348,7 @@ Os próximos parâmetros compartilham as mesmas propriedades que os listadas à 
 
 ## Usando Temas
 
-**[1]** Na interface do editor do nível, vá para o **menu de temas** e selecione a opção "**? **";
+**[1]** Na interface do editor do nível, vá para o **menu de temas** e selecione a opção "**?**";
 
 ![Step 1](https://i.imgur.com/PnySfuA.gif)
   
@@ -375,7 +375,7 @@ Se você quiser usar efeitos customizados: clique no ícone **cat** para habilit
 
 ### Ativando músicas customizadas em temas internos
  
-Se você deseja usar músicas customizadas em outro tema: abra o **menu de áudio** e selecione a opção "**? **".
+Se você deseja usar músicas customizadas em outro tema: abra o **menu de áudio** e selecione a opção "**?**".
 
 ![Step 6](https://i.imgur.com/rpQq4GM.gif )
 
