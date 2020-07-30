@@ -95,7 +95,7 @@
 > The file wasn't properly generated, something may have interrupted the exporting step, usually when the game is closed during the save process or some fatal error shows up. There is no way to recover it.
 
 • **Songs won't play.**
-> Try moving the game directory to a shorter location. If it's on a different driver, try moving it to the main one (usually ``C:/``)
+> Try moving the game directory to a shorter location. If it's on a different driver, try moving it to the main one (usually ``C:\``)
 
 • **I can't change the key binding.**
 > In 1.S it is not possible, however you can use gamepads compatible with *DirectInput* or *Xinput* by enabling it on settings menu.
@@ -109,7 +109,7 @@
 > UniMaker 1.S (version 1.2) is essentially version 1.0 with performance improvements, revamped themes and effects, support for customizations and a more estable experience in general. 1.S is compatible with all courses created with previous versions. This is the latest open-beta available at the moment.
 
 • **How do I create and use custom themes?**
-Scroll down to the **Customization Guide** section.
+> Scroll down and read the **Customization Guide** section.
 
 • **Where can I share my courses with other people?**
 > In the official [Discord](https://discord.me/marionetwork) server or any other place of your choice. You can also share your themes!
@@ -141,8 +141,8 @@ Scroll down to the **Customization Guide** section.
 First, you should look for a base, on ``/Courses/[Customization Example]`` folder there are 3 different custom templates that you can use:  
 
 - **Simple** [Recommended]
-- **Layered GFX Parallax & Particles**
-- **Animated & Custom Effects**
+- **Layers, Parallax & Particles**
+- **Animations**
 
 After choosing a template, modify any assets you want with an image editor (for sprites) and audio editor (for musics) of your choice.
 
