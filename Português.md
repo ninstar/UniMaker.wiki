@@ -1,0 +1,401 @@
+<p align="center"><img src="https://github.com/MarioSilvaGH/UniMaker/raw/master/Assets/logo_monod.png" width="90%"></p>
+<div align="center">[Português] 1.S Documentação por Mario Silva (Nin★) </div>
+
+**Sumário**
+- User Guide
+	- Básico
+	- Recursos Adicionais
+	- Solução de Problemas
+	- Perguntas e Respostas
+- Guia de Customização
+	- Primeiros Passos
+	- Referência
+	- Usando Temas
+- Guia do Desenvolvedor
+	- Requisitos
+	- Importando Músicas
+
+# Guia de Usuario
+*Esta seção possui todas as informações básicas que você precisa saber sobre o UniMaker.*
+
+## Básico
+
+### Controles do Mario (Teclado)
+
+|Ação					|Tecla			|Teclas alternativas
+|-|-|-
+|**Saltar**				|Z				|P, SHIFT
+|**Correr**				|X				|O, CTRL
+|**Mover**				|Setas			|WASD
+|**Salto Girátorio**	|CIMA + SALTO	|- - -
+
+
+### Colocando itens dentro de blocos
+
+1. Coloque um item e um bloco em uma área vazia separados um do outro
+2. Arraste esse item sobre o bloco pressionando e segurando o **botão esquerdo do mouse**
+3. Solte o item soltando o **botão esquerdo do mouse**
+
+![Reproduction](https://i.imgur.com/r9MzyZS.gif)
+
+### Acessando versões alternativas de um elemento
+
+1.	Selecione um elemento no menu **Elementos**
+2. Pressione *SHIFT* ou *E*
+
+![Reproduction](https://i.imgur.com/d6QPHjI.gif)
+
+> **Obs.:** Nem todos os elementos têm uma versão alternativa.
+
+### Alterando o tamanho das plataformas semi-sólidas
+
+1. Coloque o elemento semi-sólido em uma área vazia
+2. Segure esse semi-sólido ao pressionar e segurar o **botão esquerdo do mouse**
+3. Pressione e segure o **botão direito do mouse** também
+4. Com os dois botões pressionados:
+- Pressione **seta para a esquerda ou direita** para diminuir e aumentar o **tamanho horizontal**.
+- Pressione **seta para cima ou para baixo** para diminuir e aumentar o **tamanho vertical**.
+5. Após alterar o tamanho, primeiro solte o **botão direito do mouse** e depois o **botão esquerdo do mouse** para colocar o elemento na área novamente.
+
+![Reproduction](https://i.imgur.com/naMWRvw.gif)
+
+> **Dica:** Você também pode usar as teclas WASD.
+
+## Recursos Adicionais
+
+### Atalhos da interface (Teclado)
+
+|Tecla			|Ação
+|-|-
+|**SPACEBAR**	|Teste rápido seu nível.
+|**ALT**		|Teste seu nível desde o início.
+|**TAB**		|Abre o menu de elementos.
+|**L**			|Alternar visibilidade do layout.
+|**G**			|Alternar visibilidade / tipo de grade.
+|**V**			|Alternar visibilidade do jogador.
+|**T**			|Alternar rastros do jogador.
+|**ESCAPE**		|Abre o menu principal.
+|**END**		|Enquanto estiver jogando um nível: Começar do início.
+
+### Como importar rapidamente níveis da Internet
+
+> **Obs.:** Isso funciona apenas com links que contêm ``.uni`` ou ``.unis`` no final do url!
+
+1. Copie o link do nível
+2. Selecione a opção para abrir um nível como faria normalmente
+3. Invés de selecionar um arquivo, cole o link na barra à esquerda do botão **abrir **
+4. Pressione **abrir** e aguarde até que o curso seja baixado e iniciado automaticamente
+
+##  Solução de Problemas
+
+• **Não consigo salvar meu nível, o arquivo não aparece.**
+> Por razões desconhecidas, não é possível salvar os níveis no mesmo diretório do jogo, você pode tentar salvar em um diretório diferente. É sempre recomendável executar o jogo como administrador.
+
+• **Não consigo carregar meu nível, ele está incompleto / totalmente vazio.**
+> O arquivo não foi gerado corretamente, algo pode ter interrompido o processo de exportação, geralmente quando o jogo é fechado durante o processo de salvamento ou aparece algum fatal error. Não há como recuperá-lo.
+
+• **As músicas não estão tocando.**
+> Tente mover o diretório do jogo para um local mais curto. Se estiver em um driver diferente, tente movê-lo para o principal (geralmente ``C:/``)
+
+• **Não consigo alterar a ligação das teclas.**
+> No 1.S, não é possível, no entanto, você pode usar gamepads compatíveis com *DirectInput* ou *Xinput* ativando-o no menu de configurações.
+
+• **Estou usando um gamepad, mas o mapeamento de botões não funciona como o esperado.**
+> Nesse caso, eu recomendo usar um software terceiro para mapear os controles, você pode tentar algo como [antimicro](https://github.com/AntiMicro/antimicro).
+
+## Perguntas e Respostas
+
+• **Qual é a diferença entre a versão 1.S e as versões anteriores?**
+> O UniMaker 1.S (versão 1.2) é essencialmente a versão 1.0, com melhorias de desempenho, temas e efeitos melhorados, suporte para customizações e no geral uma experiência mais estável. 1.S é compatível com todos os níveis criados com versões anteriores. Este é o último open beta disponível no momento.
+
+• **Como criar e usar temas customizados? **
+> Role para baixo até a seção **Guia de Customização**.
+
+• **Onde posso compartilhar meus níveis com outras pessoas? **
+> No servidor oficial [Discord](https://discord.me/marionetwork) ou em qualquer outro local de sua escolha. Você também pode compartilhar seus temas!
+
+• **Como apago meu registro de pontuação e níveis jogados? **
+> Primeiro feche o UniMaker e abra o explorador de arquivos, na barra de endereço, digite: ``%localappdata%\UniMaker`` e em seguida, exclua ``settings.ini``.
+
+• **O UniMaker receberá novas atualizações?**
+> O UniMaker DX (versão 2.0) é a próxima versão que ainda está em desenvolvimento com vários novos recursos, como:
+>
+> • Novos inimigos e itens
+> • Gráficos e trilha sonora completamente renovados
+> • Novo criador de níveis
+>
+> Você pode encontrar o devlog no meu servidor [Discord](https://invite.gg/ninstar). Antes de perguntar se algo específico será incluído no jogo, verifique esta [planilha](https://docs.google.com/spreadsheets/d/1LBNlquFfb_48AVD0iN6SuQewGiFuM6X1mUcMkwP1vdY) com informações mais detalhadas.
+>
+> ** Obs.:** O UniMaker DX não tem data de lançamento definida.
+
+• **Existe uma versão mobile?** (Android, iOS)
+> Não oficialmente, e não tenho planos de fazer uma devido a limitações técnicas, tanto o UniMaker 1.S quanto o UniMaker DX têm funções essenciais limitadas aos desktops.
+
+• **Por que algumas partes das customizações parecem não ser usadas?**
+> As customizações são projetadas para serem cruzadas entre o UniMaker 1.S e o UniMaker DX, algumas partes serão usadas apenas no UniMaker DX.
+
+# Guia de Customização
+
+## Primeiros Passos
+
+Primeiro, você deve procurar uma base, na pasta ``/Courses/[Customization Example]`` existem três modelos diferentes que você pode usar:
+
+- **Simple** [Recomendado]
+- **Layered GFX Parallax & Particles**
+- **Animated & Custom Effects**
+
+Após escolher um modelo, modifique todos os recursos que desejar com um editor de imagens (para sprites) e um editor de áudio (para músicas) de sua escolha.
+
+Aqui estão algumas recomendações que você deve levar em consideração:
+1. O UniMaker usa **animações baseadas em faixa**, portanto, para todas as animações, cada quadro fica ao lado do outro em um único arquivo
+2. **Não exceda os limites do sprite**, exceto plano de fundo e efeitos
+3. **Você pode definir qualquer tamanho para o plano de fundo**, mas lembre-se de que isso pode afetar o desempenho para você e outras pessoas, o mesmo se aplica a sprites com muitos quadros de animação.
+4. ** Todos os sprites devem ter um canal alpha** (transparência), não é possível usar as cores chaves para serem removidas automaticamente (por exemplo: verde ou magenta)
+5. **Todos os arquivos de música devem estar em ** ``.ogg`` (*Vorbis*), este é o único
+formato que o motor do UniMaker aceita
+- Eu recomendo usar o [Audacity](https://www.audacityteam.org/) para exportar para este formato.
+
+## Referência
+
+Aqui está uma lista do conteúdo de cada arquivo de configuração e como usar seus parâmetros.
+
+### ``uni_scenery.txt``
+
+• **Base do arquivo**
+```ini
+[UNI_SCENERY]
+underwater = 0
+color_grid = 0
+
+sprsheet_frames = 1
+sprsheet_anim = 0
+bg_frames = 1
+bg_anim = 0
+
+bg_color_r = 255
+bg_color_g = 255
+bg_color_b = 255
+
+bg_camfixed = 0
+bg_parallax_h = 1
+bg_parallax_v = 0
+bg_range_h = 0
+bg_range_v = 0
+bg_tiled_h = 1
+bg_tiled_v = 1
+bg_offset_h = 0
+bg_offset_v = 0
+bg_scroll_h = 0
+bg_scroll_v = 0
+
+emitter_type = 0
+emitter_intensity = 0
+```
+
+• **Descrição dos parâmetros**
+
+**underwater** = ...
+|Estado|Resultado
+|-|-|
+|``0``|Sem água/lava.
+|``1``|A área é preenchida por água.
+|``2``|A área é parcialmente coberta por água.
+|``3``|A área é parcialmente coberta por lava.
+
+**color_grid** = ...
+|Estado|Resultado
+|-|-
+|``0``|Preto, recomendado para fundos mais claros.
+|``1``|Branco, recomendado para fundos mais escuros.
+
+**sprsheet_frames** = ...
+**bg_frames** = ...
+|Estado|Resultado
+|-|-
+|``X``|[Qualquer valor] A quantidade de quadros para animar.
+
+**sprsheet_anim** = ...
+**bg_anim** = ...
+|Estado|Resultado
+|-|-
+|``X``|[Qualquer valor] A quantidade de quadros para serem incrementados a cada quadro do jogo durante ao ciclo da animação.
+> O jogo é executado a 60 quadros por segundo, quanto menor o valor, mais rápido.
+
+**bg_color_r** = ...
+**bg_color_g** = ...
+**bg_color_b** = ...
+|Estado|Resultado
+|-|-
+|``0`` ~ ``255``|Preenche o plano de fundo com uma específica cor componente. Veja a imagem abaixo:
+
+![RGB Example](https://i.imgur.com/OjLyI06.png)
+
+**bg_camfixed** = ...
+|Estado|Resultado
+|-|-|
+|``0``|*Padrão*
+|``1``|O plano de fundo é fixo em relação à posição da câmera.
+
+**bg_range_h** = ...
+**bg_range_v** = ...
+|Estado|Resultado
+|-|-|
+|``0``|*Padrão*
+|``X``|[Qualquer valor] A força de paralaxe do plano de fundo.
+>É recomendável usar decimais. Exemplo: 1,50
+
+**bg_tiled_h** = ...
+**bg_tiled_v** = ...
+|Estado|Resultado
+|-|-|
+|``0``|O plano de fundo não é desenhado em toda a área.
+|``1``|*Padrão*
+
+**bg_offset_h** = ...
+**bg_offset_v** = ...
+|Estado|Resultado
+|-|-|
+|``X``|[Qualquer valor] Posição inicial do plano de fundo (em pixels)
+> Você também pode usar valores negativos.
+
+**bg_scroll_h** = ...
+**bg_scroll_v** = ...
+|Estado|Resultado
+|-|-|
+|``X``|[Qualquer valor] Velocidade de rolagem do plano de fundo (em pixels)
+> Valores negativos farão a rolagem ir na direção oposta. Você também pode usar decimais.
+
+**emitter_type** = ...
+|Estado|Resultado
+|-|-|
+|``0``|[*Padrão*] Nenhum.
+|``1``|Emissor de **chuva**.
+|``2``|Emissor de **neve**.
+|``3``|Emissor de **tempestade de areia**.
+|``4``|Emissor de **cinzas**.
+|``5``|Emissor de **vento**.
+
+**emitter_intensity** = ...
+|Estado|Resultado
+|-|-|
+|``0``|*Padrão*
+|``1``|Maior fluxo de partículas.
+
+### ``uni_effect_X.txt``
+
+X representa o índice, pode variar de 1 a 5.
+
+• **Base do arquivo**
+```ini
+[UNI_EFFECT]
+opacity = 1.00
+depth = 0
+bmode = 0
+
+frames = 1
+anim = 0
+
+camfixed = 0
+parallax_h = 1
+parallax_v = 0
+range_h = 0
+range_v = 0
+tiled_h = 1
+tiled_v = 1
+offset_h = 0
+offset_v = 0
+scroll_h = 0
+scroll_v = 0
+```
+
+• **Descrição dos parâmetros**
+
+**opacity** = ...
+|Estado|Resultado
+|-|-|
+|``0`` ~ ``1``|A opacidade da camada de efeito.
+> É recomendável usar decimais. Exemplo: 0,50 = 50%
+
+**depth** = ...
+|Estado|Resultado
+|-|-|
+|``0``| A camada de efeito é colocada em segundo plano.
+|``1``| A camada de efeito é colocada em primeiro plano.
+> O índice do arquivo mencionado anteriormente também influencia na profundidade final da camada de efeito. Além disso, cada camada tem seu próprio intervalo de paralaxe. Veja a imagem abaixo:
+
+![Depths](https://i.imgur.com/5g2sTFJ.png)
+
+**bmode** = ...
+|Estado|Resultado
+|-|-|
+|``0``|[*Default*] Modo de sobreposição **normal**.
+|``1``|Modo de sobreposição **aditivo**.
+|``2``|Modo de sobreposição **subtrativo**.
+|``3``|Modo de sobreposição **máximo**.
+
+Os próximos parâmetros compartilham as mesmas propriedades que os listadas à direita:
+
+|Parâmetro	 			|Faz o mesmo que:
+|-|-
+|frames					|bg_frames
+|anim					|bg_anim
+|camfixed				|bg_camfixed
+|parallax_h, parallax_v	|bg_parallax_h, bg_parallax_v
+|range_h, range_v		|bg_range_h, bg_range_v
+|tiled_h, tiled_v		|bg_tiled_h, bg_tiled_v
+|offset_h, offset_v		|bg_offset_h, bg_offset_v
+|scroll_h, scroll_v		|bg_scroll_h, bg_scroll_v
+
+## Usando Temas
+
+**[1]** Na interface do editor do nível, vá para o **menu de temas** e selecione a opção "**? **";
+
+![Step 1](https://i.imgur.com/PnySfuA.gif)
+  
+**[2]** Salve seu nível e crie uma pasta;
+
+![Step 2](https://i.imgur.com/akdwTCE.gif)
+  
+**[3]** Mova o nível e todos os arquivos de customização para essa pasta;
+
+![Step 3](https://i.imgur.com/pT6HeqJ.gif)
+  
+**[4]** Volte para a interface do editor e carregue o mesmo arquivo de nível novamente.
+
+![Step 4](https://i.imgur.com/wFShh0C.gif)
+ 
+ 
+### Ativando camadas de efeito
+
+Se você quiser usar efeitos customizados: clique no ícone **cat** para habilitá-los, mas só funcionará se houver pelo menos um arquivo ``uni_effect_X.png`` na pasta do nível.
+
+![Step 5](https://i.imgur.com/6yzh2t8.gif)
+
+> Você também pode usar camadas de efeito em qualquer tema interno.
+
+### Ativando músicas customizadas em temas internos
+ 
+Se você deseja usar músicas customizadas em outro tema: abra o **menu de áudio** e selecione a opção "**? **".
+
+![Step 6](https://i.imgur.com/rpQq4GM.gif )
+
+# Guia do Desenvolvedor
+
+*Esta seção foi criada especificamente para desenvolvedores e pessoas interessadas em modificar o código fonte.*
+
+## Requisitos
+
+Para compilar, você precisará de:
+
+ • GameMaker: Studio 1.4 ou GameMaker Studio 2
+ 
+> **Obs.:** Como esses projetos foram escritos com o GameMaker: Studio 1.4 ao importar para o GameMaker Studio 2, você provavelmente precisará fazer alguns ajustes manualmente para compilá-lo corretamente, como converter algumas strings em valores reais e vice-versa.
+
+## Importando Músicas
+
+Por motivos de direitos autorais, nenhum dos códigos-fonte contém músicas em seus pacotes, mas você pode extraí-los de versões compiladas, siga estas etapas:
+
+1. Baixe o executável compilado
+2. Vá para a subpasta ``UniMaker`` (onde o executável está localizado) e copie todos os arquivos ``.ogg``.
+3. Abra seu projeto no GameMaker Studio, vá para a pasta ``Included Files`` visível na árvore de recursos e importe todos os arquivos que foram copiados.
+4. Compile o projeto e pronto!
