@@ -4,7 +4,7 @@
 **Summary**
 - User Guide
 	- Basics
-	- Additional
+	- Additional Features
 	- Troubleshooting
 	- Questions and Answers
 - Customization Guide
@@ -61,7 +61,7 @@
 
 > **Tip:** You can also use the WASD keys instead of the arrows.
 
-## Additional features
+## Additional Features
 
 ### UI Shortcuts (Keyboard)
 
@@ -84,7 +84,7 @@
 1. Copy the link of the course
 2. Select the option to open a course as you normally would do
 3. Instead of selecting a file, paste the link in the bar to the left of the **open** button
-4. Hit **open** and wait until the course is automatically download and started.
+4. Hit **open** and wait until the course is automatically download and started
 
 ##  Troubleshooting
 
@@ -109,7 +109,7 @@
 > UniMaker 1.S (version 1.2) is essentially version 1.0 with performance improvements, revamped themes and effects, support for customizations and a more estable experience in general. 1.S is compatible with all courses created with previous versions. This is the latest open-beta available at the moment.
 
 • **How do I create and use custom themes?**
-> Read the ``Customization Guide.rtf`` included in the game for information regarding theme creation,  follow this [guide](https://ninstars.blogspot.com/2020/03/customization-guide-unimaker-1s.html) if you want to know how to use them on your courses.
+Scroll down to the **Customization Guide** section.
 
 • **Where can I share my courses with other people?**
 > In the official [Discord](https://discord.me/marionetwork) server or any other place of your choice. You can also share your themes!
@@ -150,7 +150,7 @@ Here are some recommendations that you should take into account:
 1. UniMaker uses **strip-based animations**, so for all animations, each frame is next to each other in a single file
 2.	**Don't exceed the sprite's limits**, except the background and effects
 3.	**You can set any size for the Background**, but keep in mind that this can impact the performance for you and other people, the same applies to sprites with too many animation frames.
-4.	**All sprites must have an alpha channel** (transparency), you can not use key colors to be automatically removed (E.g.: green or purple)
+4.	**All sprites must have an alpha channel** (transparency), you can not use key colors to be automatically removed (E.g.: green or magenta)
 5.	**All song files should be in** ``.ogg`` (*Vorbis*), this the only 
 format that UniMaker's engine accepts
 	- I recommend using [Audacity](https://www.audacityteam.org/) to export in this format.
@@ -195,7 +195,7 @@ emitter_intensity = 0
 • **Parameters description**
 
 **underwater** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``|No water/lava.
 |``1``|The area is filled by water.
@@ -203,7 +203,7 @@ emitter_intensity = 0
 |``3``|The area is partially covered by lava.
 
 **color_grid** = ...
-|State|Effect
+|State|Result
 |-|-
 |``0``|Black, recommended to lighter backgrounds.
 |``1``|White, recommended to darker backgrounds.
@@ -212,68 +212,61 @@ emitter_intensity = 0
 **bg_frames** = ...
 |State|Result
 |-|-
-|``X``| [Any value] The amount of frames to animate.
-
-**sprsheet_frames** = ...
-**bg_frames** = ...
-|State|Result
-|-|-
-|``X``| [Any value] The amount of frames to be incremented each in-game frame during for the animation of the sprite sheet.
-
+|``X``|[Any value] The amount of frames to animate.
 
 **sprsheet_anim** = ...
 **bg_anim** = ...
 |State|Result
 |-|-
-|``X``| [Any value] The amount of frames to be incremented each in-game frame during for the animation of the sprite sheet.
-> Since the game runs at 60 frames per second, the lower the value the faster.
+|``X``|[Any value] The amount of frames to be incremented each in-game frame during the animation cycle.
+> The game runs at 60 frames per second, the lower the value the faster.
 
 **bg_color_r** = ...
 **bg_color_g** = ...
 **bg_color_b** = ...
 |State|Result
 |-|-
-|``0`` ~ ``255``| Fill background with a specific component color. See the image bellow:
+|``0`` ~ ``255``|Fill background with a specific component color. See the image bellow:
 
 ![RGB Example](https://i.imgur.com/OjLyI06.png)
 
 **bg_camfixed** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``|*Default*
 |``1``|The background is fixed relative to the camera position.
 
 **bg_range_h** = ...
 **bg_range_v** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``|*Default*
-|``X``|[Any value] The strength of the background's parallax.
+|``X``|[Any value] The strength of the background parallax.
 > It is recommended to use decimals. Example: 1.50
 
 **bg_tiled_h** = ...
 **bg_tiled_v** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``|The background isn't drawn in the entire area.
 |``1``|*Default*
 
 **bg_offset_h** = ...
 **bg_offset_v** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``X``|[Any value] Initial position of the background (in pixels)
 > You can use negative values as well.
 
 **bg_scroll_h** = ...
 **bg_scroll_v** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``X``|[Any value] Scrolling speed of the background (in pixels)
 > Negative values will make it scroll to the opposite direction. You can also use decimals.
 
 **emitter_type** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``|[*Default*] None.
 |``1``|**Rain** emitter.
@@ -283,10 +276,10 @@ emitter_intensity = 0
 |``5``|**Wind** emitter.
 
 **emitter_intensity** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``|*Default*
-|``1``| Higher particle flow.
+|``1``|Higher particle flow.
 
 ### ``uni_effect_X.txt``
 
@@ -318,27 +311,26 @@ scroll_v = 0
 • **Parameters description**
 
 **opacity** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0`` ~ ``1``|The opacity of the effect layer.
 > It is recommended to use decimals. Example: 0.50 = 50%
 
 **depth** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``| The effect layer is placed in the background.
 |``1``| The effect layer is placed in the foreground.
-
 > The file's index mentioned earlier also influences in the final depth of the effect layer, Also, each layer has its own parallax range. See the image below:
 
 ![Depths](https://i.imgur.com/5g2sTFJ.png)
 
 **bmode** = ...
-|State|Effect
+|State|Result
 |-|-|
 |``0``|[*Default*] **Normal** blend mode.
-|``1``|**Add** blend mode.
-|``2``|**Subtract** blend mode.
+|``1``|**Additive** blend mode.
+|``2``|**Subtractive** blend mode.
 |``3``|**Max** blend mode.
 
 The next parameters share the same properties as those listed on the right:
