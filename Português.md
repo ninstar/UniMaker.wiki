@@ -208,21 +208,21 @@ emitter_intensity = 0
 |``0``|Preto, recomendado para fundos mais claros.
 |``1``|Branco, recomendado para fundos mais escuros.
 
-**sprsheet_frames** = ...
+**sprsheet_frames** = ...  
 **bg_frames** = ...
 |Estado|Resultado
 |-|-
-|``X``|[Qualquer valor] A quantidade de quadros para animar.
+|``Qualquer valor``| A quantidade de quadros para animar.
 
-**sprsheet_anim** = ...
+**sprsheet_anim** = ...  
 **bg_anim** = ...
 |Estado|Resultado
 |-|-
-|``X``|[Qualquer valor] A quantidade de quadros para serem incrementados a cada quadro do jogo durante ao ciclo da animação.
-> O jogo é executado a 60 quadros por segundo, quanto menor o valor, mais rápido.
+|``Qualquer valor``| O intervalo de tempo em que a animação avança um quadro (em quadros)
+> Como o jogo é executado a 60 quadros por segundo, se você o definir como ``60`` ele avançará 1 quadro a cada segundo, o mesmo se você o definir como ``120`` para avançar 1 quadro a cada 2 segundos ou ``30`` para avançar 2 quadros por segundo. Quanto menor, mais rápido.
 
-**bg_color_r** = ...
-**bg_color_g** = ...
+**bg_color_r** = ...  
+**bg_color_g** = ...  
 **bg_color_b** = ...
 |Estado|Resultado
 |-|-
@@ -236,33 +236,33 @@ emitter_intensity = 0
 |``0``|*Padrão*
 |``1``|O plano de fundo é fixo em relação à posição da câmera.
 
-**bg_range_h** = ...
+**bg_range_h** = ...  
 **bg_range_v** = ...
 |Estado|Resultado
 |-|-|
 |``0``|*Padrão*
 |``X``|[Qualquer valor] A força de paralaxe do plano de fundo.
->É recomendável usar decimais. Exemplo: 1,50
+>É recomendável usar decimais. Exemplo: ``1.50`` (Lembre-se de usar ``.``, não use ``,`` para decimais!)
 
-**bg_tiled_h** = ...
+**bg_tiled_h** = ...  
 **bg_tiled_v** = ...
 |Estado|Resultado
 |-|-|
 |``0``|O plano de fundo não é desenhado em toda a área.
 |``1``|*Padrão*
 
-**bg_offset_h** = ...
+**bg_offset_h** = ...  
 **bg_offset_v** = ...
 |Estado|Resultado
 |-|-|
-|``X``|[Qualquer valor] Posição inicial do plano de fundo (em pixels)
+|``Qualquer valor``|Posição inicial do plano de fundo (em pixels)
 > Você também pode usar valores negativos.
 
-**bg_scroll_h** = ...
+**bg_scroll_h** = ...  
 **bg_scroll_v** = ...
 |Estado|Resultado
 |-|-|
-|``X``|[Qualquer valor] Velocidade de rolagem do plano de fundo (em pixels)
+|``Qualquer valor``|Velocidade de rolagem do plano de fundo (em pixels)
 > Valores negativos farão a rolagem ir na direção oposta. Você também pode usar decimais.
 
 **emitter_type** = ...
@@ -283,7 +283,7 @@ emitter_intensity = 0
 
 ### ``uni_effect_X.txt``
 
-X representa o índice, pode variar de 1 a 5.
+``X`` representa o índice, pode variar de ``1`` a ``5``.
 
 • **Base do arquivo**
 ```ini
@@ -314,7 +314,7 @@ scroll_v = 0
 |Estado|Resultado
 |-|-|
 |``0`` ~ ``1``|A opacidade da camada de efeito.
-> É recomendável usar decimais. Exemplo: 0,50 = 50%
+> É recomendável usar decimais. Exemplo: ``0.50`` = 50%
 
 **depth** = ...
 |Estado|Resultado
