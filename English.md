@@ -208,21 +208,21 @@ emitter_intensity = 0
 |``0``|Black, recommended to lighter backgrounds.
 |``1``|White, recommended to darker backgrounds.
 
-**sprsheet_frames** = ...
+**sprsheet_frames** = ...  
 **bg_frames** = ...
 |State|Result
 |-|-
 |``X``|[Any value] The amount of frames to animate.
 
-**sprsheet_anim** = ...
+**sprsheet_anim** = ...  
 **bg_anim** = ...
 |State|Result
 |-|-
-|``X``|[Any value] The amount of frames to be incremented each in-game frame during the animation cycle.
-> The game runs at 60 frames per second, the lower the value the faster.
+|``Any value``|The time interval in which the animation advance one frame (in frames)
+> Since the game runs at 60 frames per second, If you set it to ``60``, it will advance 1 frame every second, the same if you set it to ``120`` to advance 1 frame every 2 seconds or ``30`` to advance 2 frames every second. The lower the faster.
 
-**bg_color_r** = ...
-**bg_color_g** = ...
+**bg_color_r** = ...  
+**bg_color_g** = ...  
 **bg_color_b** = ...
 |State|Result
 |-|-
@@ -236,33 +236,33 @@ emitter_intensity = 0
 |``0``|*Default*
 |``1``|The background is fixed relative to the camera position.
 
-**bg_range_h** = ...
+**bg_range_h** = ...  
 **bg_range_v** = ...
 |State|Result
 |-|-|
 |``0``|*Default*
-|``X``|[Any value] The strength of the background parallax.
-> It is recommended to use decimals. Example: 1.50
+|``Any value``|The strength of the background parallax.
+> It is recommended to use decimals. Example: ``1.50``
 
-**bg_tiled_h** = ...
+**bg_tiled_h** = ...  
 **bg_tiled_v** = ...
 |State|Result
 |-|-|
 |``0``|The background isn't drawn in the entire area.
 |``1``|*Default*
 
-**bg_offset_h** = ...
+**bg_offset_h** = ...  
 **bg_offset_v** = ...
 |State|Result
 |-|-|
-|``X``|[Any value] Initial position of the background (in pixels)
+|``Any value``|Initial position of the background (in pixels)
 > You can use negative values as well.
 
-**bg_scroll_h** = ...
+**bg_scroll_h** = ...  
 **bg_scroll_v** = ...
 |State|Result
 |-|-|
-|``X``|[Any value] Scrolling speed of the background (in pixels)
+|``Any value``|Scrolling speed of the background (in pixels)
 > Negative values will make it scroll to the opposite direction. You can also use decimals.
 
 **emitter_type** = ...
@@ -283,7 +283,7 @@ emitter_intensity = 0
 
 ### ``uni_effect_X.txt``
 
-X represents the index, it can range from 1 to 5.
+``X`` represents the index, it can range from ``1`` to ``5``.
 
 • **Base file**
 ```ini
@@ -314,7 +314,7 @@ scroll_v = 0
 |State|Result
 |-|-|
 |``0`` ~ ``1``|The opacity of the effect layer.
-> It is recommended to use decimals. Example: 0.50 = 50%
+> It is recommended to use decimals. Example: ``0.50`` = 50%
 
 **depth** = ...
 |State|Result
