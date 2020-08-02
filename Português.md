@@ -2,7 +2,7 @@
 <div align="center">[Português] 1.S Documentação por Mario Silva (Nin★) </div>
 
 **Sumário**
-- Guia de Usuário
+- Guia do Usuário
 	- Básico
 	- Recursos Adicionais
 	- Solução de Problemas
@@ -15,7 +15,7 @@
 	- Requisitos
 	- Importando Músicas
 
-# Guia de Usuário
+# Guia do Usuário
 *Esta seção possui todas as informações básicas que você precisa saber sobre o UniMaker.*
 
 ## Básico
