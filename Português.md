@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/MarioSilvaGH/UniMaker/raw/master/Assets/logo_monod.png" width="90%"></p>
+<p align="center"><img src="https://i.imgur.com/qSNTGfl.png" width="100%"></p>
 <div align="center">[Português] 1.S Documentação por Mario Silva (Nin★) </div>
 
 **Sumário**
