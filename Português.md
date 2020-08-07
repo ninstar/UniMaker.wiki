@@ -1,19 +1,21 @@
 <p align="center"><img src="https://i.imgur.com/qSNTGfl.png" width="100%"></p>
-<div align="center">[Português] 1.S Documentação por Mario Silva (Nin★) </div>
 
-**Sumário**
-- Guia do Usuário
-	- Básico
-	- Recursos Adicionais
-	- Solução de Problemas
-	- Perguntas e Respostas
-- Guia de Customização
-	- Primeiros Passos
-	- Referência
-	- Usando Temas
-- Guia do Desenvolvedor
-	- Requisitos
-	- Importando Músicas
+**Documentação para UniMaker 1.S** - Versão: ``1.2.3``
+• Por *Mario Silva (Nin★)*
+
+**Índice**
+  1. [Guia do Usuário](#guia-do-usuário)  
+1.1 [Básico](#básico)  
+1.2 [Recursos Adicionais](#recursos-adicionais)  
+1.3 [Solução de Problemas](#solução-de-problemas)  
+1.4 [Perguntas e Respostas](#perguntas-e-respostas)  
+  2. [Guia de Customização](#guia-de-customização)  
+2.1 [Primeiros Passos](#guia-de-customização)  
+2.2 [Referência](#referência)  
+2.3 [Usando Temas](#usando-temas)  
+  3. [Guia do Desenvolvedor](#guia-do-desenvolvedor)  
+3.1 [Requisitos](#requisitos)  
+3.2 [Importando Músicas](#importando-músicas)  
 
 # Guia do Usuário
 *Esta seção possui todas as informações básicas que você precisa saber sobre o UniMaker.*
