@@ -91,7 +91,7 @@
 • **I can't save my course, the file does not appear.**
 > For unknown reasons it is not possible to save courses in the same directory as the game, you can try saving in a different directory; it's always recommended to run the game as administrator.
 
-• **I can't load my course, it's incomplete or totally empty.**
+• **I can't load my course, it's incomplete / totally empty.**
 > The file wasn't properly generated, something may have interrupted the exporting step, usually when the game is closed during the save process or some fatal error shows up. There is no way to recover it.
 
 • **Songs won't play.**
@@ -118,7 +118,7 @@
 > First close UniMaker, then open you file explorer, in the address bar type: ``%localappdata%\UniMaker`` and then delete the ``settings.ini``.
 
 • **Will UniMaker receive new updates?**
-> UniMaker DX (version 2.0) is the upcoming version that still under development with tons of new features such as:
+> UniMaker DX (version 2.0) is the upcoming version that is still under development with tons of new features such as:
 > 
 > • New enemies and items
 > • Completely revamped graphics and soundtrack
