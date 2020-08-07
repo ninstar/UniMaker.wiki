@@ -84,7 +84,7 @@
 1. Copy the link of the course
 2. Select the option to open a course as you normally would do
 3. Instead of selecting a file, paste the link in the bar to the left of the **open** button
-4. Hit **open** and wait until the course is automatically download and started
+4. Hit **open** and wait until the course is automatically downloaded and started
 
 ##  Troubleshooting
 
