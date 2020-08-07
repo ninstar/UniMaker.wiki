@@ -1,19 +1,21 @@
 <p align="center"><img src="https://i.imgur.com/qSNTGfl.png" width="100%"></p>
-<div align="center">[English] 1.S Documentation by Mario Silva (Nin★) </div>
 
-**Summary**
-- User Guide
-	- Basics
-	- Additional Features
-	- Troubleshooting
-	- Questions and Answers
-- Customization Guide
-	- First Steps
-	- Reference
-	- Using Themes
-- Developer Guide
-	- Requirements
-	- Importing Songs
+**Documentation for UniMaker 1.S** - Version: ``1.2.3``
+• by *Mario Silva (Nin★)*
+
+**Content**
+1. [User Guide](#user-guide)
+1.1 [Basics](#basics)
+1.2 [Additional Features](#additional-features)
+1.3 [Troubleshooting](#troubleshooting)
+1.4 [Questions and Answers](#questions-and-answers)
+2. [Customization Guide](#customization-guide)
+2.1 [First Steps](#first-steps)
+2.2 [Reference](#reference)
+2.3 [Using Themes](#using-themes)
+3. [Developer Guide](#developer-guide)
+3.1 [Requirements](#requirements)
+3.2 [Importing Songs](#importing-songs)
 
 # User Guide
 *This section has all the basic information you need to know about UniMaker.*
