@@ -35,7 +35,7 @@
 ### Placing items inside blocks
 
 1.	Place an item and a block in an empty area apart from each other
-2.	Drag this item over the block by pressing and holding the **left mouse button**
+2.	Drag that item over the block by pressing and holding the **left mouse button**
 3.	Then drop the item by releasing the **left mouse button**
 
 ![Reproduction](https://i.imgur.com/r9MzyZS.gif)
@@ -108,7 +108,7 @@
 ## Questions and Answers
 
 • **What is the difference between version 1.S and the previous versions?**
-> UniMaker 1.S (version 1.2) is essentially version 1.0 with performance improvements, revamped themes and effects, support for customizations and a more estable experience in general. 1.S is compatible with all courses created with previous versions. This is the latest open-beta available at the moment.
+> UniMaker 1.S (version 1.2) essentially has performance improvements, revamped themes and effects, support for customizations and a more stable experience in general. 1.S is compatible with all courses created with previous versions. This is the latest open-beta available at the moment.
 
 • **How do I create and use custom themes?**
 > Scroll down and read the **Customization Guide** section.
@@ -135,6 +135,9 @@
 
 • **Why some parts of the customizations seem to be unused?**
 > Customizations are designed to be crossed between UniMaker 1.S and UniMaker DX, some parts will only be used in UniMaker DX.
+
+• **Why can't I use pipes?**
+> This beta does not yet have a multi-area system. This will be implemented in UniMaker DX, pipes can be used as decorations, as well as some other features that are still in beta stage.
 
 # Customization Guide
 
