@@ -110,13 +110,13 @@
 • **Qual é a diferença entre a versão 1.S e as versões anteriores?**
 > O UniMaker 1.S (versão 1.2) possui essencialmente melhorias de desempenho, temas e efeitos melhorados, suporte para customizações e no geral uma experiência mais estável. 1.S é compatível com todos os níveis criados com versões anteriores. Este é o último open beta disponível no momento.
 
-• **Como criar e usar temas customizados? **
+• **Como criar e usar temas customizados?**
 > Role para baixo até a seção **Guia de Customização**.
 
-• **Onde posso compartilhar meus níveis com outras pessoas? **
+• **Onde posso compartilhar meus níveis com outras pessoas?**
 > No servidor oficial [Discord](https://discord.me/marionetwork) ou em qualquer outro local de sua escolha. Você também pode compartilhar seus temas!
 
-• **Como apago meu registro de pontuação e níveis jogados? **
+• **Como apago meu registro de pontuação e níveis jogados?**
 > Primeiro feche o UniMaker e abra o explorador de arquivos, na barra de endereço, digite: ``%localappdata%\UniMaker`` e em seguida, exclua ``settings.ini``.
 
 • **O UniMaker receberá novas atualizações?**
