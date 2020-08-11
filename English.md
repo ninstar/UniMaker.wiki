@@ -135,12 +135,12 @@
 >**Note:** UniMaker DX has no defined release date.
 
 • **Why can't I use warp pipes?**
-> The current beta (1.S) does not support multiples sub-areas. This will be implemented in UniMaker DX, for now pipes can be used as decorations, as well as some other features that are still in beta stage.
+> The current beta (1.S) does not support multiples sub-areas, This will be implemented in UniMaker DX. For now pipes can be used as decorations, as well as some other features that are still in beta stage.
 
 • **Why some parts of the customizations seem to be unused?**
 > Customizations are designed to be crossed between UniMaker 1.S and UniMaker DX, some parts will only be used in UniMaker DX.
 
-• **Is there a mobile version?** (Ie .: Android, iOS)
+• **Is there a mobile version?** (I.e.: Android, iOS)
 > Not officially, and I do not have plans on making one due to technical limitations, both UniMaker 1.S and UniMaker DX have essential functions that are limited to desktops.
 
 # Customization Guide
