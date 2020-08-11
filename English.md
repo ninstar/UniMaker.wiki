@@ -128,17 +128,20 @@
 > • Brand new course maker
 >
 > You can find the devlog on my [Discord](https://invite.gg/ninstar) server. Before asking if anything specific will be include in the game, please check this [spreadsheet](https://docs.google.com/spreadsheets/d/1LBNlquFfb_48AVD0iN6SuQewGiFuM6X1mUcMkwP1vdY) with more detailed information.
+
+• **Is UniMaker DX playable? And how can I be a beta tester?**
+> UniMaker DX does not have any playable open beta yet and is only available to selected developers, it is being developed in an totally different environment from the other versions, but when it is finished it will be public and open source for everyone to play.
 >
 >**Note:** UniMaker DX has no defined release date.
 
-• **Is there a mobile version?** (Ie .: Android, iOS)
-> Not officially, and I do not have plans on making one due to technical limitations, both UniMaker 1.S and UniMaker DX have essential functions that are limited to desktops.
+• **Why can't I use warp pipes?**
+> The current beta (1.S) does not support multiples sub-areas. This will be implemented in UniMaker DX, for now pipes can be used as decorations, as well as some other features that are still in beta stage.
 
 • **Why some parts of the customizations seem to be unused?**
 > Customizations are designed to be crossed between UniMaker 1.S and UniMaker DX, some parts will only be used in UniMaker DX.
 
-• **Why can't I use warp pipes?**
-> This beta does not have support for multiples sub-areas. This will be implemented in UniMaker DX, for now pipes can be used as decorations, as well as some other features that are still in beta stage.
+• **Is there a mobile version?** (Ie .: Android, iOS)
+> Not officially, and I do not have plans on making one due to technical limitations, both UniMaker 1.S and UniMaker DX have essential functions that are limited to desktops.
 
 # Customization Guide
 
