@@ -131,12 +131,12 @@
 • **O UniMaker DX é jogável? E como posso ser um beta tester?**
 > O UniMaker DX ainda não tem nenhum beta aberto jogável e está disponível apenas para desenvolvedores selecionados, ele está sendo desenvolvido em um ambiente totalmente diferente das outras versões, mas quando for concluído será público e de código aberto para todos jogarem.
 >
-> ** Obs.:** O UniMaker DX não tem data de lançamento definida.
+> **Obs.:** O UniMaker DX não tem data de lançamento definida.
 
 • **Por que não posso usar warp pipes/canos?**
-> A atual beta 1.S não oferece suporte para múltiplas subáreas. Isso será implementado no UniMaker DX, por enquanto os canos podem ser usados como decoração, assim como alguns outros recursos que ainda estão em fase beta.
+> A atual beta 1.S não oferece suporte para múltiplas sub-áreas, isso será implementado no UniMaker DX. Por enquanto os canos podem ser usados como decoração, assim como alguns outros recursos que ainda estão em fase beta.
 
-• **Por que algumas partes das customizações parecem não ser usadas?**
+• **Por que algumas partes das customizações parecem não ser utilizadas?**
 > As customizações são projetadas para serem cruzadas entre o UniMaker 1.S e o UniMaker DX, algumas partes serão usadas apenas no UniMaker DX.
 
 • **Existe uma versão mobile?** (Android, iOS)
