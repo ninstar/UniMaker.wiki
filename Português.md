@@ -108,7 +108,7 @@
 ## Perguntas e Respostas
 
 • **Qual é a diferença entre a versão 1.S e as versões anteriores?**
-> O UniMaker 1.S (versão 1.2) é essencialmente a versão 1.0, com melhorias de desempenho, temas e efeitos melhorados, suporte para customizações e no geral uma experiência mais estável. 1.S é compatível com todos os níveis criados com versões anteriores. Este é o último open beta disponível no momento.
+> O UniMaker 1.S (versão 1.2) possui essencialmente melhorias de desempenho, temas e efeitos melhorados, suporte para customizações e no geral uma experiência mais estável. 1.S é compatível com todos os níveis criados com versões anteriores. Este é o último open beta disponível no momento.
 
 • **Como criar e usar temas customizados? **
 > Role para baixo até a seção **Guia de Customização**.
@@ -127,14 +127,20 @@
 > • Novo criador de níveis
 >
 > Você pode encontrar o devlog no meu servidor [Discord](https://invite.gg/ninstar). Antes de perguntar se algo específico será incluído no jogo, verifique esta [planilha](https://docs.google.com/spreadsheets/d/1LBNlquFfb_48AVD0iN6SuQewGiFuM6X1mUcMkwP1vdY) com informações mais detalhadas.
+
+• **O UniMaker DX é jogável? E como posso ser um beta tester?**
+> O UniMaker DX ainda não tem nenhum beta aberto jogável e está disponível apenas para desenvolvedores selecionados, ele está sendo desenvolvido em um ambiente totalmente diferente das outras versões, mas quando for concluído será público e de código aberto para todos jogarem.
 >
 > ** Obs.:** O UniMaker DX não tem data de lançamento definida.
 
-• **Existe uma versão mobile?** (Android, iOS)
-> Não oficialmente, e não tenho planos de fazer uma devido a limitações técnicas, tanto o UniMaker 1.S quanto o UniMaker DX têm funções essenciais limitadas aos desktops.
+• **Por que não posso usar warp pipes/canos?**
+> A atual beta 1.S não oferece suporte para múltiplas subáreas. Isso será implementado no UniMaker DX, por enquanto os canos podem ser usados como decoração, assim como alguns outros recursos que ainda estão em fase beta.
 
 • **Por que algumas partes das customizações parecem não ser usadas?**
 > As customizações são projetadas para serem cruzadas entre o UniMaker 1.S e o UniMaker DX, algumas partes serão usadas apenas no UniMaker DX.
+
+• **Existe uma versão mobile?** (Android, iOS)
+> Não oficialmente, e não tenho planos de fazer uma devido a limitações técnicas, tanto o UniMaker 1.S quanto o UniMaker DX têm funções essenciais limitadas aos desktops.
 
 # Guia de Customização
 
