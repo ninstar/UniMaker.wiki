@@ -1,3 +1,4 @@
+
 <p align="center"><img src="https://i.imgur.com/qSNTGfl.png" width="100%"></p>
 
 **Documentation for UniMaker 1.S** - Version: ``1.2.3``
@@ -136,8 +137,8 @@
 • **Why some parts of the customizations seem to be unused?**
 > Customizations are designed to be crossed between UniMaker 1.S and UniMaker DX, some parts will only be used in UniMaker DX.
 
-• **Why can't I use pipes?**
-> This beta does not yet have a multi-area system. This will be implemented in UniMaker DX, pipes can be used as decorations, as well as some other features that are still in beta stage.
+• **Why can't I use warp pipes?**
+> This beta does not have support for multiples sub-areas. This will be implemented in UniMaker DX, for now pipes can be used as decorations, as well as some other features that are still in beta stage.
 
 # Customization Guide
 
