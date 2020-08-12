@@ -36,7 +36,7 @@
 ### Placing items inside blocks
 
 1.	Place an item and a block in an empty area apart from each other
-2.	Drag that item over the block by pressing and holding the **left mouse button**
+2.	Drag the item over the block by pressing and holding the **left mouse button**
 3.	Then drop the item by releasing the **left mouse button**
 
 ![Reproduction](https://i.imgur.com/r9MzyZS.gif)
