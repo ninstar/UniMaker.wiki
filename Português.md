@@ -29,7 +29,7 @@
 |**Saltar**				|Z				|P, SHIFT
 |**Correr**				|X				|O, CTRL
 |**Mover**				|Setas			|WASD
-|**Salto Girátorio**	|CIMA + SALTO	|- - -
+|**Salto Giratório**	|CIMA + SALTO	|- - -
 
 
 ### Colocando itens dentro de blocos
