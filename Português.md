@@ -57,7 +57,7 @@
 4. Com os dois botões pressionados:
 - Pressione **seta para a esquerda ou direita** para diminuir e aumentar o **tamanho horizontal**.
 - Pressione **seta para cima ou para baixo** para diminuir e aumentar o **tamanho vertical**.
-5. Após alterar o tamanho, primeiro solte o **botão direito do mouse** e depois o **botão esquerdo do mouse** para colocar o elemento na área novamente.
+5. Após alterar o tamanho, primeiro solte o **botão direito do mouse** e depois o **botão esquerdo** para colocar o elemento na área novamente.
 
 ![Reproduction](https://i.imgur.com/naMWRvw.gif)
 
@@ -72,10 +72,10 @@
 |**SPACEBAR**	|Teste rápido seu nível.
 |**ALT**		|Teste seu nível desde o início.
 |**TAB**		|Abre o menu de elementos.
-|**L**			|Alternar visibilidade do layout.
-|**G**			|Alternar visibilidade / tipo de grade.
-|**V**			|Alternar visibilidade do jogador.
-|**T**			|Alternar rastros do jogador.
+|**L**			|Alterna visibilidade do layout.
+|**G**			|Alterna visibilidade / tipo de grade.
+|**V**			|Alterna visibilidade do jogador.
+|**T**			|Alterna rastros do jogador.
 |**ESCAPE**		|Abre o menu principal.
 |**END**		|Enquanto estiver jogando um nível: Começar do início.
 
@@ -85,7 +85,7 @@
 
 1. Copie o link do nível
 2. Selecione a opção para abrir um nível como faria normalmente
-3. Invés de selecionar um arquivo, cole o link na barra à esquerda do botão **abrir **
+3. Invés de selecionar um arquivo, cole o link na barra à esquerda do botão **abrir**
 4. Pressione **abrir** e aguarde até que o curso seja baixado e iniciado automaticamente
 
 ##  Solução de Problemas
@@ -114,7 +114,7 @@
 > Role para baixo até a seção **Guia de Customização**.
 
 • **Onde posso compartilhar meus níveis com outras pessoas?**
-> No servidor oficial [Discord](https://discord.me/marionetwork) ou em qualquer outro local de sua escolha. Você também pode compartilhar seus temas!
+> No servidor oficial no [Discord](https://discord.me/marionetwork) ou em qualquer outro local de sua escolha. Você também pode compartilhar seus temas!
 
 • **Como apago meu registro de pontuação e níveis jogados?**
 > Primeiro feche o UniMaker e abra o explorador de arquivos, na barra de endereço, digite: ``%localappdata%\UniMaker`` e em seguida, exclua ``settings.ini``.
@@ -126,7 +126,7 @@
 > • Gráficos e trilha sonora completamente renovados
 > • Novo criador de níveis
 >
-> Você pode encontrar o devlog no meu servidor [Discord](https://invite.gg/ninstar). Antes de perguntar se algo específico será incluído no jogo, verifique esta [planilha](https://docs.google.com/spreadsheets/d/1LBNlquFfb_48AVD0iN6SuQewGiFuM6X1mUcMkwP1vdY) com informações mais detalhadas.
+> Você pode encontrar o devlog no meu servidor no [Discord](https://invite.gg/ninstar). Antes de perguntar se algo específico será incluído no jogo, verifique esta [planilha](https://docs.google.com/spreadsheets/d/1LBNlquFfb_48AVD0iN6SuQewGiFuM6X1mUcMkwP1vdY) com informações mais detalhadas.
 
 • **O UniMaker DX é jogável? E como posso ser um beta tester?**
 > O UniMaker DX ainda não tem nenhum beta aberto jogável e está disponível apenas para desenvolvedores selecionados, ele está sendo desenvolvido em um ambiente totalmente diferente das outras versões, mas quando for concluído será público e de código aberto para todos jogarem.
@@ -155,11 +155,11 @@ Primeiro, você deve procurar uma base, na pasta ``/Courses/[Customization Examp
 Após escolher um modelo, modifique todos os recursos que desejar com um editor de imagens (para sprites) e um editor de áudio (para músicas) de sua escolha.
 
 Aqui estão algumas recomendações que você deve levar em consideração:
-1. O UniMaker usa **animações baseadas em faixa**, portanto, para todas as animações, cada quadro fica ao lado do outro em um único arquivo
+1. O UniMaker usa **animações baseadas em faixas** (Strip), portanto, para todas as animações, cada quadro fica ao lado do outro em um único arquivo
 2. **Não exceda os limites do sprite**, exceto plano de fundo e efeitos
 3. **Você pode definir qualquer tamanho para o plano de fundo**, mas lembre-se de que isso pode afetar o desempenho para você e outras pessoas, o mesmo se aplica a sprites com muitos quadros de animação.
-4. ** Todos os sprites devem ter um canal alpha** (transparência), não é possível usar as cores chaves para serem removidas automaticamente (por exemplo: verde ou magenta)
-5. **Todos os arquivos de música devem estar em ** ``.ogg`` (*Vorbis*), este é o único
+4. **Todos os sprites devem ter um canal alpha** para transparência, não é possível usar as cores chaves para serem removidas automaticamente (por exemplo: verde ou magenta)
+5. **Todos os arquivos de música devem estar em** ``.ogg`` (*Vorbis*), este é o único
 formato que o motor do UniMaker aceita
 - Eu recomendo usar o [Audacity](https://www.audacityteam.org/) para exportar para este formato.
 
@@ -249,8 +249,8 @@ emitter_intensity = 0
 |Estado|Resultado
 |-|-|
 |``0``|*Padrão*
-|``X``|[Qualquer valor] A força de paralaxe do plano de fundo.
->É recomendável usar decimais. Exemplo: ``1.50`` (Lembre-se de usar ``.``, não use ``,`` para decimais!)
+|``Qualquer valor``| A força de paralaxe do plano de fundo.
+>É recomendado usar decimais. Exemplo: ``1.50`` (Lembre-se de usar ``.``, não use ``,`` para decimais!)
 
 **bg_tiled_h** = ...  
 **bg_tiled_v** = ...
@@ -322,7 +322,7 @@ scroll_v = 0
 |Estado|Resultado
 |-|-|
 |``0`` ~ ``1``|A opacidade da camada de efeito.
-> É recomendável usar decimais. Exemplo: ``0.50`` = 50%
+> É recomendado usar decimais. Exemplo: ``0.50`` = 50%
 
 **depth** = ...
 |Estado|Resultado
