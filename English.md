@@ -130,12 +130,12 @@
 > You can find the devlog on my [Discord](https://invite.gg/ninstar) server. Before asking if anything specific will be include in the game, please check this [spreadsheet](https://docs.google.com/spreadsheets/d/1LBNlquFfb_48AVD0iN6SuQewGiFuM6X1mUcMkwP1vdY) with more detailed information.
 
 • **Is UniMaker DX playable? And how can I be a beta tester?**
-> UniMaker DX does not have any playable open beta yet and is only available to selected developers, it is being developed in an totally different environment from the other versions, but when it is finished it will be public and open source for everyone to play.
+> UniMaker DX does not have any playable open beta yet and it is only available to selected developers, it is being developed in an totally different environment from the other versions, but when it is finished it will be public and open source for everyone to play.
 >
 >**Note:** UniMaker DX has no defined release date.
 
 • **Why can't I use warp pipes?**
-> The current beta (1.S) does not support multiples sub-areas, This will be implemented in UniMaker DX. For now pipes can be used as decorations, as well as some other features that are still in beta stage.
+> The current beta (1.S) does not support multiples sub-areas, this will be implemented in UniMaker DX. For now pipes can be used as decorations, as well as some other features that are still in beta stage.
 
 • **Why some parts of the customizations seem to be unused?**
 > Customizations are designed to be crossed between UniMaker 1.S and UniMaker DX, some parts will only be used in UniMaker DX.
@@ -214,8 +214,8 @@ emitter_intensity = 0
 **color_grid** = ...
 |State|Result
 |-|-
-|``0``|Black, recommended to lighter backgrounds.
-|``1``|White, recommended to darker backgrounds.
+|``0``|Black, recommended for lighter backgrounds.
+|``1``|White, recommended for darker backgrounds.
 
 **sprsheet_frames** = ...  
 **bg_frames** = ...
