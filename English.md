@@ -58,7 +58,7 @@
 4.	With both buttons held:
 	- Press **left or right arrow** to decrease and increase the **horizontal size**.
 	- Press **up or down arrow** to decrease and increase the **vertical size**.
-5.	After changing the size, first release the **right mouse button** and then the **left mouse button** to place the element on the area again.
+5.	After changing the size, first release the **right mouse button** and then the **left button** to place the element on the area again.
 
 ![Reproduction](https://i.imgur.com/naMWRvw.gif)
 
