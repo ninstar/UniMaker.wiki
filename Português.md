@@ -34,8 +34,8 @@
 
 ### Colocando itens dentro de blocos
 
-1. Coloque um item e um bloco em uma área vazia separados um do outro
-2. Arraste esse item sobre o bloco pressionando e segurando o **botão esquerdo do mouse**
+1. Coloque um item e um bloco em uma área vazia separados uns dos outros
+2. Arraste o item sobre o bloco pressionando e segurando o **botão esquerdo do mouse**
 3. Solte o item soltando o **botão esquerdo do mouse**
 
 ![Reproduction](https://i.imgur.com/r9MzyZS.gif)
