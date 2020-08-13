@@ -1,4 +1,5 @@
-<p align="center"><img src="https://i.imgur.com/qSNTGfl.png" width="100%"></p>
+<img src="https://i.imgur.com/BDT7yQm.png" width="100%">
+
 
 **Documentação para UniMaker 1.S** - Versão: ``1.2.3``
 • Por *Mario Silva (Nin★)*
