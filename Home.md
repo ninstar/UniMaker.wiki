@@ -1,4 +1,4 @@
-<p align="center"><img src="https://i.imgur.com/qSNTGfl.png" width="100%"></p>
+<img src="https://i.imgur.com/BDT7yQm.png" width="100%">
 
 ## Language Selection
 
