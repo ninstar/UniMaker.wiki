@@ -27,8 +27,8 @@
 
 |Ação					|Tecla			|Teclas alternativas
 |-|-|-
-|**Saltar**				|Z				|P, SHIFT
-|**Correr**				|X				|O, CTRL
+|**Saltar**				|X				|P, SHIFT
+|**Correr**				|Z				|O, CTRL
 |**Mover**				|Setas			|WASD
 |**Salto Giratório**	|CIMA + SALTO	|- - -
 
