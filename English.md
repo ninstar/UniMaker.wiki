@@ -27,8 +27,8 @@
 
 |Action				|Key		| Alternative Keys
 |-|-|-
-|**Jump**			|Z			|P, SHIFT
-|**Dash**			|X			|O, CTRL
+|**Jump**			|X			|P, SHIFT
+|**Dash**			|Z			|O, CTRL
 |**Move & Crouch**	|Arrows		|WASD
 |**Spin Jump**		|UP + JUMP 	|- - -
 
