@@ -56,13 +56,13 @@
 2.	Hold this semi-solid by pressing and holding the **left mouse button**
 3.	Then press and hold the **right mouse button** as well
 4.	With both buttons held:
-	- Press **left or right arrow** to decrease and increase the **horizontal size**.
-	- Press **up or down arrow** to decrease and increase the **vertical size**.
+	- Press **left or right** to decrease or increase the **horizontal size**.
+	- Press **up or down** to decrease or increase the **vertical size**.
 5.	After changing the size, first release the **right mouse button** and then the **left button** to place the element on the area again.
 
 ![Reproduction](https://i.imgur.com/naMWRvw.gif)
 
-> **Tip:** You can also use the WASD keys instead of the arrows.
+> **Tip:** You can also use the WASD keys instead of arrow keys.
 
 ## Additional Features
 
