@@ -100,6 +100,9 @@
 • **As músicas não estão tocando.**
 > Tente mover o diretório do jogo para um local mais curto. Se estiver em um driver diferente, tente movê-lo para o principal (geralmente ``C:\``)
 
+• **Estou tendo problemas de desempenho.**
+> Tente alterar as configurações gráficas no jogo: defina **vsync** para ``LIG. (Alt.)`` ou defina **process. gráfico** para ``Normal``. Se o problema for com um nível específico, verifique o tamanho dos arquivos de customização, essa pode ser a causa.
+
 • **Não consigo alterar a ligação das teclas.**
 > No 1.S, não é possível, no entanto, você pode usar gamepads compatíveis com *DirectInput* ou *Xinput* ativando-o no menu de configurações.
 
