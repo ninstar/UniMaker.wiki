@@ -100,6 +100,9 @@
 • **Songs won't play.**
 > Try moving the game directory to a shorter location. If it's on a different driver, try moving it to the main one (usually ``C:\``)
 
+• **I'm having performance issues.**
+> Try changing the graphics settings in the game: set **vsync** to ``ON (Alt.)`` or set **graphic processing** to ``Normal``, If the problem is with a specific level, check the size of the customization files, this may be the cause.
+
 • **I can't change the key binding.**
 > In 1.S it is not possible, however you can use gamepads compatible with *DirectInput* or *Xinput* by enabling it on settings menu.
 
