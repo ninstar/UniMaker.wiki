@@ -1,3 +1,4 @@
+
 <img src="https://i.imgur.com/BDT7yQm.png" width="100%">
 
 
@@ -87,9 +88,13 @@
 1. Copy the link of the course
 2. Select the option to open a course as you normally would do
 3. Instead of selecting a file, paste the link in the bar to the left of the **open** button
-4. Hit **open** and wait until the course is automatically downloaded and started
+4. Select **open** and wait until the course is automatically downloaded and started
 
 ##  Troubleshooting
+
+• **Common Problems** - Before trying one of the solutions below, take the following steps from which you can avoid common problems with the game's functionality:
+> + Go to the ``.zip`` file you downloaded containing the game, right-click on the file and go to ``Properties``, check the ``Unblock`` box and click on the **apply** button, extract the game again and then, if possible, run it as **administrator**. This can solve problems regarding permissions.
+> + Avoid storing the game and its files in directories with special characters (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble while starting the game, try moving it to the main drive, usually ``C\``.
 
 • **I can't save my course, the file does not appear.**
 > For unknown reasons it is not possible to save courses in the same directory as the game, you can try saving in a different directory; it's always recommended to run the game as administrator.
@@ -161,7 +166,7 @@ After choosing a template, modify any assets you want with an image editor (for 
 Here are some recommendations that you should take into account:
 1. UniMaker uses **strip-based animations**, so for all animations, each frame is next to each other in a single file
 2.	**Don't exceed the sprite's limits**, except the background and effects
-3.	**You can set any size for the Background**, but keep in mind that this can impact the performance for you and other people, the same applies to sprites with too many animation frames.
+3.	**You can set any size for the background**, but keep in mind that this can impact the performance for you and other people, the same applies to sprites with too many animation frames.
 4.	**All sprites must have an alpha channel** (transparency), you can not use key colors to be automatically removed (E.g.: green or magenta)
 5.	**All song files should be in** ``.ogg`` (*Vorbis*), this the only 
 format that UniMaker's engine accepts
@@ -238,7 +243,7 @@ emitter_intensity = 0
 **bg_color_b** = ...
 |State|Result
 |-|-
-|``0`` ~ ``255``|Fill background with a specific component color. See the image bellow:
+|``0`` ~ ``255``|Fill the background with a specific component color. See the image bellow:
 
 ![RGB Example](https://i.imgur.com/OjLyI06.png)
 
@@ -246,14 +251,14 @@ emitter_intensity = 0
 |State|Result
 |-|-|
 |``0``|*Default*
-|``1``|The background is fixed relative to the camera position.
+|``1``|The background is fixed relatively to the camera position.
 
 **bg_range_h** = ...  
 **bg_range_v** = ...
 |State|Result
 |-|-|
 |``0``|*Default*
-|``Any value``|The strength of the background parallax.
+|``Any value``|The strength of the background's parallax.
 > It is recommended to use decimals. Example: ``1.50``
 
 **bg_tiled_h** = ...  
