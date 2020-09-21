@@ -92,9 +92,9 @@
 
 ##  Troubleshooting
 
-• **Common Problems** - Before trying one of the solutions below, take the following steps from which you can avoid common problems with the game's functionality:
+• **Common Problems** - Before trying any of the solutions below, take the following steps from which you can avoid common problems regarding the game functionality:
 > + Go to the ``.zip`` file you downloaded containing the game, right-click on the file and go to ``Properties``, check the ``Unblock`` box and click on the **apply** button, extract the game again and then, if possible, run it as **administrator**. This can solve problems regarding permissions.
-> + Avoid storing the game and its files in directories with special characters (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble while starting the game, try moving it to the main drive, usually ``C\``.
+> + Avoid storing the game and its files in directories with special characters in their names (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble while starting the game, try moving it to the main drive, usually ``C\``.
 
 • **I can't save my course, the file does not appear.**
 > For unknown reasons it is not possible to save courses in the same directory as the game, you can try saving in a different directory; it's always recommended to run the game as administrator.
