@@ -92,7 +92,7 @@
 ##  Solução de Problemas
 
 • **Problemas Comuns** - Antes de tentar uma da soluções abaixo, siga os seguintes passos dos quais podem evitar problemas comuns relacionados ao funcionamento do jogo:
-> + Vá até o arquivo ``.zip`` que você baixou contendo o jogo, clique com botão direito e vá em ``Propriedades``, então Selecione a caixa ``Desbloquear`` e clique no botão **aplicar**, extraia o jogo novamente e então o execute como **administrador** se possível. Isso pode resolver problemas relacionadas a permissões.
+> + Vá até o arquivo ``.zip`` que você baixou contendo o jogo, clique com botão direito do mouse sobre o arquivo e vá em ``Propriedades``, marque a caixa ``Desbloquear`` e clique no botão **aplicar**, extraia o jogo novamente e então o execute como **administrador** se possível. Isso pode resolver problemas relacionadas a permissões.
 > + Evite armazenar o jogo e seus arquivos em diretórios com caracteres especiais (Ex.: ``â,Ñ,ç,&.``). Se você ainda estiver tendo algum problema com inicialização do jogo, tente move-lo para o drive principal, geralmente ``C\``.
 
 • **Não consigo salvar meu nível, o arquivo não aparece.**
