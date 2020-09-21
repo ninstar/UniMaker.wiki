@@ -91,6 +91,10 @@
 
 ##  Solução de Problemas
 
+• **Problemas Comuns** - Antes de tentar uma da soluções abaixo, siga os seguintes passos dos quais podem evitar problemas comuns relacionados ao funcionamento do jogo:
+> + Vá até o arquivo ``.zip`` que você baixou contendo o jogo, clique com botão direito e vá em ``Propriedades``, então Selecione a caixa ``Desbloquear`` e clique no botão **aplicar**, extraia o jogo novamente e então o execute como **administrador** se possível. Isso pode resolver problemas relacionadas a permissões.
+> + Evite armazenar o jogo e seus arquivos em diretórios com caracteres especiais (Ex.: ``â,Ñ,ç,&.``). Se você ainda estiver tendo algum problema com inicialização do jogo, tente move-lo para o drive principal, geralmente ``C\``.
+
 • **Não consigo salvar meu nível, o arquivo não aparece.**
 > Por razões desconhecidas, não é possível salvar os níveis no mesmo diretório do jogo, você pode tentar salvar em um diretório diferente. É sempre recomendável executar o jogo como administrador.
 
@@ -98,7 +102,7 @@
 > O arquivo não foi gerado corretamente, algo pode ter interrompido o processo de exportação, geralmente quando o jogo é fechado durante o processo de salvamento ou aparece algum fatal error. Não há como recuperá-lo.
 
 • **As músicas não estão tocando.**
-> Tente mover o diretório do jogo para um local mais curto. Se estiver em um driver diferente, tente movê-lo para o principal (geralmente ``C:\``)
+> Tente mover o diretório do jogo para um local mais curto. Se estiver em um driver diferente, tente movê-lo para o principal (geralmente ``C:\``).
 
 • **Estou tendo problemas de desempenho.**
 > Tente alterar as configurações gráficas no jogo: defina **vsync** para ``LIG. (Alt.)`` ou defina **process. gráfico** para ``Normal``. Se o problema for com um nível específico, verifique o tamanho dos arquivos de customização, essa pode ser a causa.
