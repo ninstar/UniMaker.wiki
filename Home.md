@@ -1,15 +1,14 @@
-<img src="https://i.imgur.com/BDT7yQm.png" width="100%">
+<img alt="Card" src="https://i.imgur.com/UDyoxXf.png" width="100%">
 
-## Language Selection
+## Manual
 
-Select which language you want to read the documentation:
->[**English**](https://github.com/MarioSilvaGH/UniMaker/wiki/English)  
->[**Português**](https://github.com/MarioSilvaGH/UniMaker/wiki/Portugu%C3%AAs)
+Select which version and language you want to read the manual:
+
+- ``1.2`` | **UniMaker 1.S**
+	- [**English**](https://github.com/MarioSilvaGH/UniMaker/wiki/1.S-%7C-English)  
+	- [**Português**](https://github.com/MarioSilvaGH/UniMaker/wiki/1.S-%7C-Portugu%C3%AAs)
+
+- ``2.0`` | **UniMaker DX**
+	- *n/a*
 
 🤍 Translations into other languages are welcome.
-
-### Links
-
-+ [Community](https://discord.me/marionetwork) - Discord
-+ [Download Page](https://gamejolt.com/games/unimaker/413202) - Game Jolt
-+ [Source Code](https://github.com/MarioSilvaGH/UniMaker/tree/master) - Master
