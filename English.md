@@ -1,11 +1,6 @@
+<img alt="Card" src="https://i.imgur.com/UDyoxXf.png" width="100%">
 
-<img src="https://i.imgur.com/BDT7yQm.png" width="100%">
-
-
-**Documentation for UniMaker 1.S** - Version: ``1.2.3``
-• by *Mario Silva (Nin★)*
-
-**Content**
+**UniMaker • Manual** // Version: ``1.2``
 1. [User Guide](#user-guide)  
 1.1 [Basics](#basics)  
 1.2 [Additional Features](#additional-features)  
@@ -31,8 +26,15 @@
 |**Jump**			|X			|P, SHIFT
 |**Dash**			|Z			|O, CTRL
 |**Move & Crouch**	|Arrows		|WASD
-|**Spin Jump**		|UP + JUMP 	|- - -
+|**Spin Jump**		|UP + JUMP 	|
 
+### Managing courses
+
+By clicking on the **coursebot** ![coursebot](https://i.imgur.com/HK6vvU7.png =32x) icon, the following options will be available:
+
+- ![Save](https://i.imgur.com/YJoLbH3.png =24x) **Save** - Exports your course into a file to your local storage.
+- ![Load](https://i.imgur.com/mFt2Htn.png =24x) **Load** - Imports a course file from your local storage. It replaces any data that is currently loaded in the course maker, make sure to save your current course before loading another one.
+- ![Image](https://i.imgur.com/xov59pV.png =24x) **Image** - Generates a ``.png`` image of the current course. You can use it as a preview when sharing your course.
 
 ### Placing items inside blocks
 
@@ -81,7 +83,7 @@
 |**ESCAPE**		|Open main menu.
 |**END**		|While playing a course: Start over.
 
-### How to quickly import courses from the internet
+### Quickly load courses from the internet
 
 > **Note:** This only works with links that contain ``.uni`` or ``.unis`` at the very end of the url!
 
@@ -124,6 +126,9 @@
 
 • **Where can I share my courses with other people?**
 > In the official [Discord](https://discord.me/marionetwork) server or any other place of your choice. You can also share your themes!
+
+• **How do I share my course if I use customizations?**
+> Just as you would normally do, the only difference is that you must share the customizations files alongside your course file, you can do this easily by putting everything in a single ``.zip`` file.
 
 • **How do I erase my score record and courses played?**
 > First close UniMaker, then open you file explorer, in the address bar type: ``%localappdata%\UniMaker`` and then delete the ``settings.ini``.
@@ -377,7 +382,7 @@ The next parameters share the same properties as those listed on the right:
 
 ![Step 3](https://i.imgur.com/pT6HeqJ.gif)
   
-**[4]** Go back to the editor interface and load the same course file once again.
+**[4]** Go back to the course maker and load the same course file once again.
 
 ![Step 4](https://i.imgur.com/wFShh0C.gif)
  
@@ -404,7 +409,7 @@ If you want to use custom songs in another theme: open the **audio menu** and th
 
 In order to compile you will need:
 
- • GameMaker: Studio 1.4 or GameMaker Studio 2
+ • *GameMaker: Studio - v1.4.9999* or newer.
  
 > **Note:** Since these projects were written with GameMaker: Studio 1.4 when importing to GameMaker Studio 2 you will probably have to manually make some adjustments in order to compile it properly, such as converting some strings to real values and vice versa.
 
