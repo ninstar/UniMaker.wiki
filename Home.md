@@ -1,6 +1,7 @@
+
 <img alt="Card" src="https://i.imgur.com/UDyoxXf.png" width="100%">
 
-## Manual
+## Manuals
 
 Select which version and language you want to read the manual:
 
@@ -10,5 +11,9 @@ Select which version and language you want to read the manual:
 
 - ``2.0`` | **UniMaker DX**
 	- *n/a*
+
+## Translation Credits
+
+- Mario Silva (Nin★) - ``English, Portuguese``
 
 🤍 Translations into other languages are welcome.
