@@ -4,12 +4,8 @@
 
 Select which version and language you want to read the manual:
 
-- ``1.2`` | **UniMaker 1.S**
-	- [**English**](https://github.com/ninstar/UniMaker/wiki/1.S-%7C-English)  
-	- [**Português**](https://github.com/ninstar/UniMaker/wiki/1.S-%7C-Portuguese)
-
-- ``2.0`` | **UniMaker DX**
-	- *n/a*
+- [**English**](https://github.com/ninstar/UniMaker/wiki/1.S-%7C-English)  
+- [**Português**](https://github.com/ninstar/UniMaker/wiki/1.S-%7C-Portuguese)
 
 ## Translation Credits
 
