@@ -1,6 +1,6 @@
 <img alt="Card" src="https://i.imgur.com/UDyoxXf.png" width="100%">
 
-**UniMaker • Manual** // Version: ``1.2``
+**UniMaker • Manual** // Version: ``1.2`` [UniMaker 1.S]
 
 1. [User Guide](#user-guide)  
 1.1 [Basics](#basics)  
