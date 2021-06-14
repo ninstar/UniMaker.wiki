@@ -1,4 +1,4 @@
-<img alt="Card" src="https://i.imgur.com/UDyoxXf.png" width="100%">
+<img alt="Card" src="https://i.imgur.com/1vvaueJ.png" width="100%">
 
 **UniMaker • Manual** // Version: ``1.2`` [UniMaker 1.S]
 
