@@ -159,12 +159,7 @@ The following steps can avoid/solve common problems regarding the overall functi
 > Performance improvements, revamped themes and effects, support for customizations and a more stable experience in general. Version 1.2 is compatible with all courses created with previous versions. This is the latest open-beta available at the moment.
 
 • **Will this game receive new updates?**
-> 2D Universe Studio (a.k.a. UniStudio) is the upcoming version that is still under development. It is a overhaul of the entire project with tons of new features such as: New enemies and items, completely revamped graphics and soundtrack and a brand new course maker.
-> **Tip:** You can find the devlog on my [Discord](https://invite.gg/ninstar) server.
-
-• **Is the new version already playable?**
-> It does not have any open beta yet, version 1.2 is the most up-to-date open beta avaiable.
-> **Note:** 2D Universe Studio has no defined release date. If you are a developer, you can find the source of the project at [ninstar/UniStudio](https://github.com/ninstar/UniStudio/).
+> 2D Universe Studio is the new game that is currently under development, it is an overhaul of the entire project meant to replace UniMaker once it is finished, featuring a high definition UI and tons of new elements. You can find more information at [Nin★Blog/UniStudio](https://ninstars.blogspot.com/p/unistudio.html).
 
 • **Is there a mobile version?** (I.e.: Android, iOS)
 > Not officially, and I do not have plans on making one due to technical limitations, both UniMaker has essential functions that are limited to desktops.
