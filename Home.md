@@ -1,14 +1,12 @@
-<img alt="Card" src="https://i.imgur.com/1vvaueJ.png" width="100%">
+<img alt="Banner" src="https://i.imgur.com/PQJNn2H.png" width="100%">
 
-## Manuals
+## Language
 
-Select which version and language you want to read the manual:
+Select which language you want to read the manual:
 
-- [**English**](https://github.com/ninstar/UniMaker/wiki/English)  
-- [**Português**](https://github.com/ninstar/UniMaker/wiki/Portuguese)
+- [**English**](https://github.com/ninstar/UniMaker/wiki/1.S-%7C-English)  
+- [**Português**](https://github.com/ninstar/UniMaker/wiki/1.S-%7C-Portuguese)
 
-## Translation Credits
+## Credits
 
-- Nin★ - ``English, Portuguese``
-
-🤍 Translations into other languages are welcome.
+- **English, Portuguese** ... NinStar
