@@ -16,7 +16,7 @@
 
 # User Guide
 
-*This section is made to be consulted by any user.*
+*This section is meant to be consulted by any user.*
 
 ## Basics
 
@@ -52,7 +52,7 @@ By clicking on the **coursebot** <img alt="coursebot" src="https://i.imgur.com/H
 - <img alt="load" src="https://i.imgur.com/mFt2Htn.png" width="16"> **Load** - Imports a course file from your local storage. It replaces any data that is currently loaded in the course maker, make sure to save your current course before loading another one.
 - <img alt="image" src="https://i.imgur.com/xov59pV.png" width="16"> **Image** - Generates a ``.png`` image of the current course. You can use it as a preview when sharing your course.
 
-### 🌐 Loading courses from the internet
+### Loading courses from the internet
 
 When loading courses, you can easily import them directly from the internet:
 
@@ -416,7 +416,7 @@ If you want to use custom songs in another theme: open the **audio menu** and th
 
 # Developer Guide
 
-*This section is made specifically for developers and people who are interested in modifying the game.*
+*This section is meant specifically for developers or those interested in modifying the game.*
 
 ## Compiling
 
