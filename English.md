@@ -183,7 +183,7 @@ After choosing a template, modify any assets you wish with the applications of y
 5.	**Song files should be in .ogg Vorbis**, this the only 
 format that will work with the game.
 
-## Configuration Reference
+## Configuration reference
 
 ### uni_scenery.txt
 
