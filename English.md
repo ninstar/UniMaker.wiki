@@ -27,8 +27,6 @@
 		- [Enabling effect layers](#enabling-effect-layers)
 		- [Enabling custom songs on built-in themes](#enabling-custom-songs-on-built-in-themes)
 
----
-
 # Instructions
 
 *This section is meant to be consulted by any user.*
@@ -280,7 +278,7 @@ Fill the background with a specific component color. See the image bellow:
 
 - **bg_camfixed**
 
-Setting to ``1`` makes the background follow the camera.
+Setting to ``1`` will force the background to follow the camera.
 
 ---
 
@@ -361,7 +359,7 @@ scroll_h = 0.00
 scroll_v = 0.00
 ```
 
-``?`` represents the index of the effect layer, it can range between ``1`` and ``5``.
+``?`` represents the index of the effect layer, it can go from ``1`` to ``5``.
 
 ### Parameters
 
@@ -369,7 +367,7 @@ scroll_v = 0.00
 
 The opacity of the effect layer, the lower the value the more transparent it will be.
 
-The value is normalized and ranges from ``0.00`` to ``1.00``, so ``0.75`` is the same as 75% opaque.
+The ranges from ``0.00`` to ``1.00``, so ``0.75`` is the same as 75% opaque.
 
 ---
 
@@ -411,7 +409,7 @@ The following parameters share the same properties as those listed on the right:
 
 ### Adding custom theme to a course
 
-1. In the course maker interface, go to **themes menu** and then select the "**?**" option;
+1. In the course maker interface, go to **themes menu** and then select the **? theme**;
 > ![Step 1](https://i.imgur.com/PnySfuA.gif)
 2. Save your course and create a folder;
 > ![Step 2](https://i.imgur.com/akdwTCE.gif) 
