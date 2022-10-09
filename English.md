@@ -10,7 +10,7 @@
 		- [Placing items inside blocks](#placing-items-inside-blocks)
 		- [Accessing alternative versions of an element](#accessing-alternative-versions-of-an-element)
 		- [Changing the size of semi-solid platforms](#changing-the-size-of-semi-solid-platforms)
-		- [Reseting settings](#reseting-settings)
+		- [Resetting preferences](#Resetting-preferences)
 	- [Troubleshooting](#troubleshooting)
 		- [General solutions](#general-solutions)
 		- [Specific solutions](#specific-solutions)
@@ -121,11 +121,11 @@ When loading courses, you can easily download them directly from the internet:
 
 > You can also use the **WASD** keys instead of arrow keys.
 
-### Reseting settings
+### Resetting preferences
 
 1. Close UniMaker
 2. Open your file explorer
-3. Type: ``%localappdata%\UniMaker`` in the address bar and then presse enter
+3. Type: ``%localappdata%\UniMaker`` in the address bar and then press enter
 4. Delete ``settings.ini``
 
 > This will not remove any of your courses, but the total amount of courses played will be set to zero, as well as your global score.
@@ -373,7 +373,7 @@ The ranges from ``0.00`` to ``1.00``, so ``0.75`` is the same as 75% opaque.
 
 - **depth**
 
-``0`` draws the effect layer in the background, while ``1`` draws it in the foreground.
+``0`` draws the effect layer on the background, while ``1`` draws it on the foreground.
 
 The index of the effect layer will determine the order in which it will be drawn and its parallax range (the latter if set to automatic). See the image below:
 
