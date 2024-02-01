@@ -1,4 +1,4 @@
-<img alt="Banner" src="https://i.imgur.com/PQJNn2H.png" width="100%">
+<img alt="Banner" src="https://github.com/ninstar/UniMaker/assets/17078648/0ac6678e-e90e-4cc4-9722-3f2ee42afed2" width="100%">
 
 ## Manuals
 
