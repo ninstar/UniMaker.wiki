@@ -13,7 +13,7 @@
 		- [Placing items inside blocks](#placing-items-inside-blocks)
 		- [Accessing alternative versions of an element](#accessing-alternative-versions-of-an-element)
 		- [Changing the size of semi-solid platforms](#changing-the-size-of-semi-solid-platforms)
-		- [Positioning Mario in the screen (Course Maker)][#positioning-mario-in-the-screen-(course-maker)]
+		- [Positioning Mario in the screen (Course Maker)](#positioning-mario-in-the-screen-course-maker)
 		- [Resetting preferences](#Resetting-preferences)
 	- [Troubleshooting](#troubleshooting)
 		- [General solutions](#general-solutions)
