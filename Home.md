@@ -1,4 +1,4 @@
-<img alt="Banner" src="https://github.com/ninstar/UniMaker/assets/17078648/0ac6678e-e90e-4cc4-9722-3f2ee42afed2" width="100%">
+<img alt="wiki-banner" src="https://github.com/ninstar/UniMaker/assets/17078648/0ac6678e-e90e-4cc4-9722-3f2ee42afed2" width="100%">
 
 # Table of contents
 
@@ -6,12 +6,14 @@
 	- [Basics](#basics)
 		- [Player controls](#player-controls)
 		- [Course Maker shortcuts](#course-maker-shorcuts)
+		- [Other shorcuts](#other-shorcuts)
 		- [Managing courses](#managing-courses)
 		- [Loading courses from the internet](#loading-courses-from-the-internet)
 		- [Placing and erasing elements](#placing-and-erasing-elements)
 		- [Placing items inside blocks](#placing-items-inside-blocks)
 		- [Accessing alternative versions of an element](#accessing-alternative-versions-of-an-element)
 		- [Changing the size of semi-solid platforms](#changing-the-size-of-semi-solid-platforms)
+		- [Positioning Mario in the screen (Course Maker)][#positioning-mario-in-the-screen-(course-maker)]
 		- [Resetting preferences](#Resetting-preferences)
 	- [Troubleshooting](#troubleshooting)
 		- [General solutions](#general-solutions)
@@ -52,12 +54,19 @@
 |**SPACEBAR**	|Quick test your course
 |**ALT**		|Test your course from the beginning
 |**TAB**		|Open Course Elements menu
-|**L**			|Toggle layout visibility
+|**V**			|Toggle layout visibility
 |**G**			|Toggle grid visibility / type
-|**V**			|Toggle player visibility
 |**T**			|Toggle player trails
 |**ESCAPE**		|Open main menu
+
+
+### Other shorcuts
+
+|Key 			|Action
+|-|-
+|**ALT+ENTER**	| Toggle fullscreen
 |**END**		| Start over (while playing a course)
+
 
 ### Managing courses
 
@@ -113,15 +122,19 @@ When loading courses, you can easily download them directly from the internet:
 
 1.	Place the semi-solid platform in an empty area.
 2.	Hold it by pressing and holding the **left mouse button**.
-3.	Then press and hold the **right mouse button** while keeping the left button pressed.
-4.	With both buttons pressed:
+3.	Then press and hold the **CTRL key** while keeping the left mouse button pressed.
+4.	With both pressed:
 	- Press **◁ / ▷** to change the **width**.
 	- Press **△ / ▽** to change the **height**.
-5.	After changing to the desired size, first release the **right mouse button** and then the **left button** to place the element in the course.
 
 > ![example_resize](https://github.com/ninstar/UniMaker/assets/17078648/50b7201e-ef2b-4b7e-a8da-64020851688a)
 
-> You can also use the **WASD** keys instead of arrow keys.
+> You can also use the **WASD** keys instead of arrow keys and the **right mouse button** instead of CTRL key.
+
+### Positioning Mario in the screen (Course Maker)
+
+Using the arrow keys while pressing **C** will keep the camera in place while allowing you to reposition Mario in the screen.
+
 
 ### Resetting preferences
 
