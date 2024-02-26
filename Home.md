@@ -65,7 +65,8 @@
 |Key 			|Action
 |-|-
 |**ALT+ENTER**	| Toggle fullscreen
-|**END**		| Start over (while playing a course)
+|**END**	| Start over (while playing a course)
+|**F1**		| Toggle debug mode
 
 
 ### Managing courses
