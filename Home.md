@@ -413,4 +413,4 @@ https://github.com/ninstar/UniMaker/assets/17078648/0d4d3de3-1497-4796-9fc0-38c7
 
 https://github.com/ninstar/UniMaker/assets/17078648/d9f16964-28be-4a89-a0c3-0c97e3860a8f
 
-> This will only work if there is at least an ``uni_music_play.ogg`` file is in the same folder as the course.
+> This will only work if there is at least an ``uni_music_play.ogg`` file in the same folder as the course.
