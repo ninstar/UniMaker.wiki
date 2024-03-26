@@ -1,36 +1,5 @@
 <img alt="wiki-banner" src="https://github.com/ninstar/UniMaker/assets/17078648/0ac6678e-e90e-4cc4-9722-3f2ee42afed2" width="100%">
 
-# Table of contents
-
-- [Instructions](#instructions)
-	- [Basics](#basics)
-		- [Player controls](#player-controls)
-		- [Course Maker shortcuts](#course-maker-shorcuts)
-		- [Other shorcuts](#other-shorcuts)
-		- [Managing courses](#managing-courses)
-		- [Loading courses from the internet](#loading-courses-from-the-internet)
-		- [Placing and erasing elements](#placing-and-erasing-elements)
-		- [Placing items inside blocks](#placing-items-inside-blocks)
-		- [Accessing alternative versions of an element](#accessing-alternative-versions-of-an-element)
-		- [Changing the size of semi-solid platforms](#changing-the-size-of-semi-solid-platforms)
-		- [Positioning Mario in the screen (Course Maker)](#positioning-mario-in-the-screen-course-maker)
-		- [Resetting preferences](#Resetting-preferences)
-	- [Troubleshooting](#troubleshooting)
-		- [General solutions](#general-solutions)
-		- [Specific solutions](#specific-solutions)
-- [Customizations](#customizations)
-	- [Getting started](#getting-started)
-		- [Recommendations](#recommendations)
-	- [Configuration Reference](#configuration-reference)
-		- [uni_scenery.txt](#uni_scenerytxt)
-			- [Parameters](#parameters)
-		- [uni_effect_?.txt](#uni_effect_txt)
-			- [Parameters](#parameters-1)
-	- [Using customizations](#using-customizations)
-		- [Adding custom theme to a course](#adding-custom-theme-to-a-course)
-		- [Enabling effect layers](#enabling-effect-layers)
-		- [Enabling custom songs on built-in themes](#enabling-custom-songs-on-built-in-themes)
-
 # Instructions
 
 *This section is meant to be consulted by any user.*
@@ -446,4 +415,4 @@ https://github.com/ninstar/UniMaker/assets/17078648/0d4d3de3-1497-4796-9fc0-38c7
 
 https://github.com/ninstar/UniMaker/assets/17078648/d9f16964-28be-4a89-a0c3-0c97e3860a8f
 
-> This will only work if there is at least a ``uni_music_play.ogg`` file is in the same folder as the course.
+> This will only work if there is at least an ``uni_music_play.ogg`` file is in the same folder as the course.
