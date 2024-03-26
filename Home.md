@@ -425,23 +425,25 @@ The following parameters share the same properties as those listed on the right:
 
 ### Adding custom theme to a course
 
-1. In the course maker interface, go to **themes menu** and then select the **? theme**;
-> ![step_1](https://github.com/ninstar/UniMaker/assets/17078648/7946e675-9860-486b-9a8a-e6f2e585953b)
-2. Save your course and create a folder;
-> ![step_2](https://github.com/ninstar/UniMaker/assets/17078648/54b1d200-0ecc-4548-b3da-074b11d568c1)
-3. Move the course and all customizations files into that folder;
-> ![step_3](https://github.com/ninstar/UniMaker/assets/17078648/7986cec2-b1d6-4a89-8c06-fed525e7511a)
-4. Go back to the course maker and load the same course file once again.
-> ![step_4](https://github.com/ninstar/UniMaker/assets/17078648/08b81101-f94a-49f5-b568-fe59293a1b64)
+1. Pick the "?" theme and save your course;
+2. Create a folder and move the course and theme files into it;
+3. Go back to the editor and load your course file again.
+
+
+https://github.com/ninstar/UniMaker/assets/17078648/41414598-53dc-4994-8162-333c73aa95c6
  
 ### Enabling effect layers
 
 - To enable effect layers, just click on the **cat icon**.
-> ![step_5](https://github.com/ninstar/UniMaker/assets/17078648/6d07b145-9c76-4ca7-8b8e-0f616db3fd64)
+
+https://github.com/ninstar/UniMaker/assets/17078648/0d4d3de3-1497-4796-9fc0-38c70b3923bd
 
 > This will only work if there is at least one effect layer file in the same folder as the course. You can also use effect layers on any built-in theme.
 
 ### Enabling custom songs on built-in themes
- 
-- open the **audio menu** and then click on the **?** button.
-> ![step_6](https://github.com/ninstar/UniMaker/assets/17078648/94eee2c6-63ff-4783-8705-c73f19ca20a5)
+
+- Open the audio menu and then click on the "?" button.
+
+https://github.com/ninstar/UniMaker/assets/17078648/d9f16964-28be-4a89-a0c3-0c97e3860a8f
+
+> This will only work if there is at least a ``uni_music_play.ogg`` file is in the same folder as the course.
