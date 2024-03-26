@@ -2,8 +2,6 @@
 
 # Instructions
 
-*This section is meant to be consulted by any user.*
-
 ## Basics
 
 ### Player controls
